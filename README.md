@@ -10,6 +10,7 @@
   <img src="https://img.shields.io/badge/Go-1.26-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go 1.26" />
   <a href="https://github.com/minekube/gate"><img src="https://img.shields.io/badge/Platform-Minekube_Gate-7c3aed?style=flat-square" alt="Minekube Gate" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-blue.svg?style=flat-square" alt="Apache 2.0" /></a>
+  <a href="https://discord.gg/hMpK3QpXKn"><img src="https://img.shields.io/badge/Discord-Join_the_Suite-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord" /></a>
 </p>
 
 <p>
@@ -123,6 +124,8 @@ allowed_commands = ["reconnect", "rc", "queue", "leave", "hub", "help", "msg"]
 | [`gate-skinschanger`](https://github.com/andreisugu/gate-skinschanger) | Resilient multi-provider & Mineskin URL skin switcher with live backend refresh | `Go 1.26` |
 | **[`gate-smartlimbo`](https://github.com/andreisugu/gate-smartlimbo)** *(this repo)* | Limbo failover, protected sandbox & batched backend auto-reconnect queues | `Go 1.26` |
 | [`gate-plugin-builder`](https://github.com/andreisugu/gate-plugin-builder) | Zero-config static Gate bundler (`build.sh`) + Pelican / Pterodactyl egg | `Shell` |
+
+**Questions or setup help?** Join the shared Discord for the whole Gate extensions suite: **[discord.gg/hMpK3QpXKn](https://discord.gg/hMpK3QpXKn)**
 
 ---
 
